@@ -1,0 +1,5 @@
+{
+  "name": "Rotina Escolar - Colégio Santa Rosa de Lima",
+  "description": "Uma ferramenta profissional para professores de educação infantil gerarem relatórios diários de rotina dos alunos, incluindo sono, alimentação e higiene, com exportação para PDF e auxílio de IA para observações pedagógicas.",
+  "requestFramePermissions": []
+}
